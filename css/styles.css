@@ -1,0 +1,109 @@
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #fff;
+  color: #111;
+}
+
+h2 {
+  font-weight: 400;
+  letter-spacing: 1px;
+}
+
+/* PRODUCT CARD */
+.product-card {
+  position: relative;
+  cursor: pointer;
+}
+
+.img-wrapper {
+  overflow: hidden;
+}
+
+.img-wrapper img {
+  width: 100%;
+  transition: transform 0.6s ease;
+}
+
+.product-card:hover img {
+  transform: scale(1.08);
+}
+
+/* INFO */
+.product-info {
+  padding-top: 12px;
+}
+
+.product-info h6 {
+  font-size: 14px;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.product-info p {
+  font-size: 13px;
+  color: #555;
+  margin: 4px 0 0;
+}
+
+/* BADGE */
+.badge-new {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #000;
+  color: #fff;
+  font-size: 11px;
+  padding: 4px 8px;
+  z-index: 2;
+  letter-spacing: 1px;
+}
+
+
+
+/* PRODUCT CARD */
+.product-card {
+  cursor: pointer;
+}
+
+/* IMAGE */
+.product-card img {
+  transition: transform 0.6s ease;
+}
+
+/* ZOOM */
+.product-card:hover img {
+  transform: scale(1.08);
+}
+
+/* OVERLAY */
+.img-wrapper::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.08);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.product-card:hover .img-wrapper::after {
+  opacity: 1;
+}
+
+/* TEXT ANIMATION */
+.card-title {
+  transition: transform 0.3s ease, letter-spacing 0.3s ease;
+}
+
+.product-card:hover .card-title {
+  transform: translateY(-2px);
+  letter-spacing: 0.5px;
+}
+
+/* PRICE FADE */
+.card-text {
+  transition: opacity 0.3s ease;
+}
+
+.product-card:hover .card-text {
+  opacity: 0.7;
+}
